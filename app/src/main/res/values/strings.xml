@@ -7,4 +7,16 @@
     <string name="notification_title">The Result is: %s</string>
     <string name="please_enter_a_number">Please Enter a Number</string>
     <string name="compose_version">In Compose</string>
+    <string name="firebase_token_label">FCM registration token</string>
+    <string name="firebase_token_loading">Fetching token…</string>
+    <string name="firebase_token_error">Unable to fetch token (%1$s)</string>
+    <string name="firebase_token_error_generic">unknown error</string>
+    <string name="firebase_token_permission_required">Grant notification permission to preview incoming pushes.</string>
+    <string name="firebase_token_permission_rationale">Enable notifications so we can display Firebase push messages.</string>
+    <string name="firebase_token_permission_denied">Notification permission denied. You can enable it later from system settings.</string>
+    <string name="firebase_notification_channel_id">firebase_demo_channel</string>
+    <string name="firebase_notification_channel_name">Demo push notifications</string>
+    <string name="firebase_notification_channel_description">Shows Firebase Cloud Messaging demo alerts.</string>
+    <string name="firebase_default_notification_title">Firebase demo message</string>
+    <string name="firebase_default_notification_body">Send yourself a push from the Firebase console or REST API to see it here.</string>
 </resources>

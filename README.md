@@ -29,6 +29,30 @@ Once created don't forget to update the:
 - Issues Template (bug report + feature request).
 - Pull Request Template.
 
+## Firebase Push Demo 📬
+
+- Replace `app/google-services.json` with the config generated from your Firebase project (keep the same package name or update `APP_ID` accordingly).
+- Enable Firebase Cloud Messaging in the Firebase console and download a server key for testing pushes.
+- Build and run the sample app; the home screen shows the current FCM registration token and automatically subscribes the device to the `demo` topic.
+- Allow the runtime notification permission on Android 13+ when prompted so foreground demos can surface notifications.
+- Send a notification from the Firebase console to either the displayed token or the `demo` topic, or trigger it manually:
+
+```bash
+curl -X POST https://fcm.googleapis.com/fcm/send \
+  -H "Authorization: key=${FIREBASE_SERVER_KEY}" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "to": "/topics/demo",
+    "notification": {
+      "title": "Hello from FCM",
+      "body": "This push was sent using the legacy HTTP API."
+    },
+    "data": {
+      "message": "You can also handle custom payload data in the demo service."
+    }
+  }'
+```
+
 ## Troubleshooting
 
 For help with issues which you might encounter when using this template, please refer to [TROUBLESHOOTING.md](TROUBLESHOOTING.md)
